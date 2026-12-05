@@ -1,6 +1,6 @@
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
-**Candidate Name:** <FULL NAME>
-**Institution & Roll Identifier:** VIT Chennai | <ROLL NUMBER>
+**Candidate Name:** <Kartikey Khanna>
+**Institution & Roll Identifier:** VIT Chennai | <23BAI1283>
 **GitHub Repository Link:** https://github.com/<github-username>/yubi-challenge-voiceguard
 **Target Commit Hash:** <SHA from `git rev-parse HEAD`>
 
