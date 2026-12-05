@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceguard"
+version = "1.0.0"
+description = "Invariant-driven compliance auditing for autonomous voice agents (Yubi Problem 4)"
+readme = "README.md"
+requires-python = ">=3.10"
+# Deliberately empty: the runtime uses only the Python standard library, so the
+# dependency lock is trivially exact and the container cannot drift.
+dependencies = []
+
+[project.scripts]
+voiceguard = "voiceguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
