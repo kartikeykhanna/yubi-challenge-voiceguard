@@ -1,9 +1,9 @@
-**Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
-**Candidate Name:** Kartikey Khanna
-**Institution & Roll Identifier:** VIT Chennai 
-**Roll Number:** 23BAI1283
-**GitHub Repository Link:** https://github.com/<github-username>/yubi-challenge-voiceguard
-**Target Commit Hash:** <SHA from `git rev-parse HEAD`>
+**Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification.
+**Candidate Name:** Kartikey Khanna.
+**Institution & Roll Identifier:** VIT Chennai. 
+**Roll Number:** 23BAI1283.
+**GitHub Repository Link:** https://github.com/<github-username>/yubi-challenge-voiceguard.
+**Target Commit Hash:** <SHA from `git rev-parse HEAD`>.
 
 ## 1. Problem Definition
 About 100k BFSI agent calls a day can breach regulation (RBI hours, DNC, disclosure), security (PII read-back, asking for an OTP, acting before auth) or safety (threats, misleading claims, obeying injection). The goal: audit **every** call deterministically, with evidence, and measure what the auditor misses.
